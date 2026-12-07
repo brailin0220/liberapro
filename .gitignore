@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build / packaging output
+build-exe/
+dist/
+*.exe
+*.zip
+
+# Local data and config — the app's database and Firebase config stay local
+*.db
+*.sqlite*
+config*.json
+servidor-config.json
+
+# Editor / OS
+.DS_Store
+*.swp
